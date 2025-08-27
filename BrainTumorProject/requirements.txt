@@ -1,0 +1,15 @@
+numpy
+pandas
+opencv-python
+matplotlib
+seaborn
+scikit-learn
+xgboost
+joblib
+torch
+torchvision
+torchaudio
+timm
+grad-cam
+streamlit
+pillow

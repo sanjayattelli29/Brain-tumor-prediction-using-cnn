@@ -1,0 +1,11 @@
+image_path,prediction,confidence,heatmap_path
+D:\Brain tumor\Brain Tumor Data Set\Yes\Cancer (1).jpg,Tumor,0.9976,D:\Brain tumor\BrainTumorProject\outputs\heatmaps\heatmap_Cancer (1).jpg_20250826_002110.jpg
+D:\Brain tumor\Brain Tumor Data Set\No\Not Cancer  (1).jpg,No Tumor,0.9995,D:\Brain tumor\BrainTumorProject\outputs\heatmaps\heatmap_Not Cancer  (1).jpg_20250826_002158.jpg
+D:\Brain tumor\Brain Tumor Data Set\Yes\Cancer (20).jpg,Tumor,0.9938,D:\Brain tumor\BrainTumorProject\outputs\heatmaps\heatmap_Cancer (20).jpg_20250826_002501.jpg
+D:\Brain tumor\Brain Tumor Data Set\No\Not Cancer  (8).jpg,No Tumor,0.9989,D:\Brain tumor\BrainTumorProject\outputs\heatmaps\heatmap_Not Cancer  (8).jpg_20250826_002538.jpg
+D:\Brain tumor - Copy\Brain Tumor Data Set\Yes\Cancer (8).jpg,Tumor,0.9977,D:\Brain tumor - Copy\BrainTumorProject\outputs\heatmaps\heatmap_Cancer (8).jpg_20250826_215300.jpg
+D:\Brain tumor - Copy\Brain Tumor Data Set\Yes\Cancer (8).jpg,Tumor,0.9977,D:\Brain tumor - Copy\BrainTumorProject\outputs\heatmaps\heatmap_Cancer (8).jpg_20250826_215319.jpg
+C:\Users\ATTELL~1\AppData\Local\Temp\tmphqyt44zt.jpg,Tumor,0.9370,C:\brain\BrainTumorProject\outputs\heatmaps\heatmap_tmphqyt44zt.jpg_20250826_221856.jpg
+C:\Users\ATTELL~1\AppData\Local\Temp\tmp_xdfuhdn.jpg,Tumor,0.9838,C:\brain\BrainTumorProject\outputs\heatmaps\heatmap_tmp_xdfuhdn.jpg_20250826_221921.jpg
+C:\Users\ATTELL~1\AppData\Local\Temp\tmpehhgsea_.jpg,No Tumor,0.9999,C:\brain\BrainTumorProject\outputs\heatmaps\heatmap_tmpehhgsea_.jpg_20250826_221956.jpg
+C:\brain\Brain Tumor Data Set\Yes\Cancer (10).jpg,Tumor,0.9999,C:\brain\BrainTumorProject\outputs\heatmaps\heatmap_Cancer (10).jpg_20250826_222458.jpg
